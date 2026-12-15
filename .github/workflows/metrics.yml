@@ -17,6 +17,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
+          config_display: large
           plugin_habits: yes
           plugin_habits_charts: yes
           plugin_isocalendar: yes
@@ -24,4 +25,3 @@ jobs:
           plugin_languages_indepth: yes
           plugin_topics: yes
           plugin_topics_mode: mastered
-          plugin_projects: yes
